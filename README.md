@@ -159,6 +159,4 @@ The future forecasting inputs are scenario-based simulated values. Predictions a
 **DSA Concept:** Sliding Window Algorithm  
 **Development Environment:** Google Colab
 
----
 
-**CarePredict AI — Turning Healthcare Data into Operational Intelligence.**
